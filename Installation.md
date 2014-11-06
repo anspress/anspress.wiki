@@ -27,5 +27,6 @@ Then add API keys of providers. And thats all, rest of things will be handled by
 ######Syntax highlighter
 For activating syntax highlighter install Crayon Syntax Highlighter(wordpress plugin) and activate it.
 
-I have double titles what do I do?
+I have double titles what do I do?'
+
 Go to your AnsPress options panel and check the checkbox in General tab.
