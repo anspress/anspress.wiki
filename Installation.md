@@ -9,7 +9,7 @@ First download AnsPress from:
  [only for developers] directly from [GitHub](https://github.com/open-wp/anspress)
 ##### After that follow AnsPress built-in installer.
 
-###### [recommended]For AnsPress basepage use full-width theme template.
+[recommended]For AnsPress basepage use full-width theme template.
 
 Page Shortcodes
 >[anspress]
