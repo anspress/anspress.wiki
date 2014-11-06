@@ -1,3 +1,22 @@
 # Installation
 
-Installation instruction goes here
+First download Anspress from:
+***
+
+[recommended]WordPress admin dashboard > Go to Plugins > Add New > And search for
+>AnsPress - Question and answer plugin
+
+[only for developers] directly from [GitHub](https://github.com/open-wp/anspress)
+##### After that follow AnsPress built-in installer.
+
+Page Shortcodes
+[anspress]
+add anspress shortcode to your base page for anspress to work properly
+Can I override theme ?
+Yes, you can override the theme file easily. Simply follow below steps:
+Create a anspress dir inside your currently active wordpress theme directory.
+Copy file which you want to override from AnsPress theme dir to currently created dir in your WordPress theme folder.
+Social login
+For activating social login install WordPress Social Login and activate it. Then add API keys of providers. And thats all, rest of things will be handled by AnsPress.
+Syntax highlighter
+For activating syntax highlighter install Crayon Syntax Highlighter and activate it.
