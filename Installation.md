@@ -3,10 +3,10 @@
 First download AnsPress from:
 ***
 
-[recommended]WordPress admin dashboard > Go to Plugins > Add New > And search for
->AnsPress - Question and answer plugin
+* [recommended]WordPress admin dashboard > Go to Plugins > Add New > And search for
+* >AnsPress - Question and answer plugin
 
-[only for developers] directly from [GitHub](https://github.com/open-wp/anspress)
+* [only for developers] directly from [GitHub](https://github.com/open-wp/anspress)
 ##### After that follow AnsPress built-in installer.
 
 ###### [recommended]For AnsPress basepage use full-width theme template.
@@ -18,8 +18,8 @@ Add anspress shortcode to your base page for anspress to work properly.
 
 ###### Can I override theme ?
 Yes, you can override the theme file easily. Simply follow below steps:
-Create a anspress dir inside your currently active wordpress theme directory.
-Copy file which you want to override from AnsPress theme dir to currently created dir in your WordPress theme folder.
+* Create a anspress dir inside your currently active wordpress theme directory.
+* Copy file which you want to override from AnsPress theme dir to currently created dir in your WordPress theme folder.
 
 ######Social login
 For activating social login install WordPress Social Login(wordpress plugin) and activate it. 
