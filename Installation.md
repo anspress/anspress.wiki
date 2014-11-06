@@ -11,7 +11,7 @@ First download AnsPress from:
 
 [recommended]For AnsPress basepage use full-width theme template.
 
-Page Shortcodes
+Page Shortcode
 >[anspress]
 
 Add anspress shortcode to your base page for anspress to work properly.
