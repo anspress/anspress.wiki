@@ -3,10 +3,10 @@
 First download AnsPress from:
 ***
 
-* [recommended]WordPress admin dashboard > Go to Plugins > Add New > And search for
-* >AnsPress - Question and answer plugin
+ [recommended]WordPress admin dashboard > Go to Plugins > Add New > And search for:
+ >AnsPress - Question and answer plugin
 
-* [only for developers] directly from [GitHub](https://github.com/open-wp/anspress)
+ [only for developers] directly from [GitHub](https://github.com/open-wp/anspress)
 ##### After that follow AnsPress built-in installer.
 
 ###### [recommended]For AnsPress basepage use full-width theme template.
