@@ -1,0 +1,1 @@
+For support please ask your question here: http://open-wp.com/questions
