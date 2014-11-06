@@ -1,6 +1,6 @@
 # Installation
 
-First download Anspress from:
+First download AnsPress from:
 ***
 
 [recommended]WordPress admin dashboard > Go to Plugins > Add New > And search for
