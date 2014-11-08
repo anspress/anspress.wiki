@@ -30,5 +30,3 @@ For activating syntax highlighter install Crayon Syntax Highlighter(wordpress pl
 ######I have double titles what do I do?
 
 Go to your AnsPress options panel and check the checkbox in General tab.
-######Is this plugin compatible with Disqus?
-Yes.
