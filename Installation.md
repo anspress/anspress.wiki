@@ -32,4 +32,4 @@ For activating syntax highlighter install Crayon Syntax Highlighter(wordpress pl
 Go to your AnsPress options panel and check the checkbox in General tab.
 ######My SEO <title></tile> are empty what should I do?
 
-That's because the you renamed the AnsPress base page title.If you want to rename the title go to AnsPress > Options > Pages
+That's because  you renamed the AnsPress base page title.GO to your basepage and for the title use [anspress].If you want to rename the title go to AnsPress > Options > Pages
