@@ -31,7 +31,7 @@ For activating syntax highlighter install Crayon Syntax Highlighter(wordpress pl
 
 Go to your AnsPress options panel and check the checkbox in General tab.
 ######My SEO <title></tile> are empty what should I do?
-That's because  you renamed the AnsPress base page title.Go to your basepage and for the title use .In SEO by Yoast uncheck force rewrite rule.[anspress].If you want to rename the title go to AnsPress > Options > Pages.
+That's because  you renamed the AnsPress base page title.Go to your basepage and for the title use [anspress].In SEO by Yoast uncheck force rewrite rule.If you want to rename the title go to AnsPress > Options > Pages.
 ######I get 404 when I click on the question title.
 (Posibile fix)Go to Anspress > option > permalink > type question in the text box and save.
 ######My emails are weird what should I do?
