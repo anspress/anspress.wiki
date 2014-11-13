@@ -35,5 +35,5 @@ Go to your AnsPress options panel and check the checkbox in General tab.
 That's because  you renamed the AnsPress base page title.Go to your basepage and for the title use [anspress].If you want to rename the title go to AnsPress > Options > Pages.
 ######I get 404 when I click on the question title.
 (Posibile fix)Go to Anspress > option > permalink > type question in the text box and save.In SEO by Yoast uncheck force rewrite rule.
-######My emails are Weird emails what should I do?
+######My emails are weird what should I do?
 Go to Anspress > option > general and scroll down to "Weird emails"
