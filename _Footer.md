@@ -1,1 +1,1 @@
-For support please ask your question here: http://open-wp.com/questions
+For support please ask your question here: http://anspress.io/questions
